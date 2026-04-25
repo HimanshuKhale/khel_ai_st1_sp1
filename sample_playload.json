@@ -1,0 +1,85 @@
+{
+  "match": {
+    "id": 1,
+    "title": "Team A vs Team B",
+    "venue": "KSJD Ground"
+  },
+  "innings": {
+    "id": 1,
+    "innings_number": 1,
+    "batting_team": "Team A",
+    "bowling_team": "Team B",
+    "total_overs_limit": 20
+  },
+  "balls": [
+    {
+      "over_number": 0,
+      "ball_number": 1,
+      "striker": {
+        "id": 11,
+        "name": "Rohit"
+      },
+      "non_striker": {
+        "id": 12,
+        "name": "Virat"
+      },
+      "bowler": {
+        "id": 21,
+        "name": "Bumrah"
+      },
+      "runs_off_bat": 4,
+      "extras": 0,
+      "extra_type": "",
+      "is_legal_delivery": true,
+      "wicket_fell": false,
+      "wicket_type": "",
+      "dismissed_player": null
+    },
+    {
+      "over_number": 0,
+      "ball_number": 2,
+      "striker": {
+        "id": 11,
+        "name": "Rohit"
+      },
+      "non_striker": {
+        "id": 12,
+        "name": "Virat"
+      },
+      "bowler": {
+        "id": 21,
+        "name": "Bumrah"
+      },
+      "runs_off_bat": 6,
+      "extras": 0,
+      "extra_type": "",
+      "is_legal_delivery": true,
+      "wicket_fell": false,
+      "wicket_type": "",
+      "dismissed_player": null
+    },
+    {
+      "over_number": 0,
+      "ball_number": 3,
+      "striker": {
+        "id": 11,
+        "name": "Rohit"
+      },
+      "non_striker": {
+        "id": 12,
+        "name": "Virat"
+      },
+      "bowler": {
+        "id": 21,
+        "name": "Bumrah"
+      },
+      "runs_off_bat": 0,
+      "extras": 1,
+      "extra_type": "wide",
+      "is_legal_delivery": false,
+      "wicket_fell": false,
+      "wicket_type": "",
+      "dismissed_player": null
+    }
+  ]
+}
